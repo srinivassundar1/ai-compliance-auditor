@@ -2,7 +2,7 @@
 
 > AI-powered codebase scanner that detects security vulnerabilities and compliance gaps against US federal standards (HIPAA, SOC2, NIST 800-53).
 
-[![CI](https://github.com/your-org/ai-compliance-auditor/actions/workflows/ci.yml/badge.svg)]()
+[![CI](https://github.com/srinivassundar1/ai-compliance-auditor/actions/workflows/ci.yml/badge.svg)]()
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)]()
 
