@@ -72,8 +72,8 @@ class LLMAnalyzer(BaseAnalyzer):
             if raw.startswith("```"):
                 raw = raw.split("\n", 1)[1].rsplit("```", 1)[0]
             return self._parse_response(raw, file_path)
-        except Exception:
-            return []  # Gracefully degrade if LLM fails
+        except Exception:  # noqa: BLE001 - gracefully degrade if the LLM call fails
+            return []
 
     def _parse_response(self, raw: str, file_path: str) -> list[Finding]:
         try:

@@ -8,16 +8,16 @@ from compliance_auditor.reports.generator import generate_report
 
 
 def _make_finding(**overrides) -> Finding:
-    defaults = dict(
-        rule_id="TEST-001",
-        severity=Severity.HIGH,
-        file_path="test.py",
-        line_number=10,
-        description="Test finding",
-        remediation="Fix it",
-        framework=Framework.NIST,
-        control_id="AC-2",
-    )
+    defaults = {
+        "rule_id": "TEST-001",
+        "severity": Severity.HIGH,
+        "file_path": "test.py",
+        "line_number": 10,
+        "description": "Test finding",
+        "remediation": "Fix it",
+        "framework": Framework.NIST,
+        "control_id": "AC-2",
+    }
     defaults.update(overrides)
     return Finding(**defaults)
 

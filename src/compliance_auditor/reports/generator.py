@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import json
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 from compliance_auditor.models import ScanResult, Severity
@@ -23,7 +23,7 @@ def generate_report(result: ScanResult, output_path: str, fmt: str = "html") -> 
 
 def _generate_json(result: ScanResult, output_path: str) -> None:
     data = {
-        "scan_date": datetime.now(timezone.utc).isoformat(),
+        "scan_date": datetime.now(UTC).isoformat(),
         "repo_path": result.repo_path,
         "files_scanned": result.files_scanned,
         "total_findings": len(result.findings),
@@ -99,7 +99,7 @@ def _generate_html(result: ScanResult, output_path: str) -> None:
 <body>
     <h1>🔒 Compliance Audit Report</h1>
     <p><strong>Repository:</strong> {result.repo_path}</p>
-    <p><strong>Date:</strong> {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}</p>
+    <p><strong>Date:</strong> {datetime.now(UTC).strftime('%Y-%m-%d %H:%M UTC')}</p>
     <p><strong>Files Scanned:</strong> {result.files_scanned}</p>
     <p><strong>Scan Duration:</strong> {result.duration_seconds:.1f}s</p>
 
