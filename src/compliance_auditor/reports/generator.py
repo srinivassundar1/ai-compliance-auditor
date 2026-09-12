@@ -6,7 +6,7 @@ import json
 from datetime import datetime, timezone
 from pathlib import Path
 
-from compliance_auditor.models import Finding, ScanResult, Severity
+from compliance_auditor.models import ScanResult, Severity
 
 TEMPLATE_DIR = Path(__file__).parent / "templates"
 

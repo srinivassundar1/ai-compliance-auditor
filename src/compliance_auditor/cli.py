@@ -47,7 +47,7 @@ def main(
     """Scan a codebase for compliance violations against US federal standards."""
     frameworks = [Framework(f) for f in framework]
 
-    console.print(f"\n[bold]🔒 AI Compliance Auditor[/bold]")
+    console.print("\n[bold]🔒 AI Compliance Auditor[/bold]")
     console.print(f"   Scanning: {repo_path}")
     console.print(f"   Frameworks: {', '.join(f.value.upper() for f in frameworks)}")
     console.print(f"   LLM Analysis: {'enabled' if use_llm else 'disabled'}\n")

@@ -9,3 +9,4 @@ build/
 *.html
 !tests/fixtures/*.html
 !src/**/templates/*.html
+.coverage
